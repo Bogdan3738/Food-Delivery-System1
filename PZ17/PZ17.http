@@ -1,0 +1,6 @@
+@PZ17_HostAddress = http://localhost:5220
+
+GET {{PZ17_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
